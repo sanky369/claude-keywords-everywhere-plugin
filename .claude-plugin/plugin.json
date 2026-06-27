@@ -1,0 +1,32 @@
+{
+  "name": "keywords-everywhere-research",
+  "version": "0.1.0",
+  "description": "Credit-aware keyword + competitor research over the Keywords Everywhere REST API: keyword metrics, related/PASF expansion, domain & URL ranking keywords, traffic and backlinks, plus composite niche discovery, idea validation, positioning, buyer-intent mapping, content clusters, and competitor-domain teardown.",
+  "author": {
+    "name": "Sanket Dongre"
+  },
+  "homepage": "https://github.com/sanky369/claude-keywords-everywhere-plugin",
+  "repository": "https://github.com/sanky369/claude-keywords-everywhere-plugin",
+  "license": "MIT",
+  "keywords": [
+    "keyword-research",
+    "seo",
+    "marketing",
+    "niche-discovery",
+    "positioning",
+    "competitor-research",
+    "backlinks",
+    "mcp"
+  ],
+  "mcpServers": {
+    "keywords-everywhere-research": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.mjs"
+      ],
+      "env": {
+        "KEYWORDS_EVERYWHERE_API_KEY": "${KEYWORDS_EVERYWHERE_API_KEY}"
+      }
+    }
+  }
+}

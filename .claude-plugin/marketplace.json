@@ -1,0 +1,29 @@
+{
+  "name": "sanket-plugins",
+  "owner": {
+    "name": "Sanket Dongre"
+  },
+  "metadata": {
+    "description": "Local marketplace for Sanket's Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "keywords-everywhere-research",
+      "source": "./",
+      "description": "Credit-aware keyword + competitor research (metrics, related/PASF, domain/URL ranking keywords, traffic, backlinks, niche discovery, idea validation, positioning, buyer intent, content clusters, competitor teardown) over the Keywords Everywhere API.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sanket Dongre"
+      },
+      "category": "productivity",
+      "keywords": [
+        "keyword-research",
+        "seo",
+        "marketing",
+        "competitor-research",
+        "research",
+        "mcp"
+      ]
+    }
+  ]
+}
